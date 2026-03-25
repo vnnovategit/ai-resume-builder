@@ -1,0 +1,51 @@
+<svg width="800" height="1600" viewBox="0 0 800 1600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1600" fill="#F3F4F8"/>
+  <rect x="40" y="48" width="720" height="246" rx="40" fill="#111827"/>
+  <circle cx="675" cy="120" r="120" fill="#60A5FA" fill-opacity="0.18"/>
+  <text x="84" y="122" fill="white" font-size="52" font-family="Arial" font-weight="700">AI Resume Builder</text>
+  <text x="84" y="176" fill="#D1D5DB" font-size="24" font-family="Arial">
+    <tspan x="84" dy="0">Premium resume workspace with AI rewrite</tspan>
+    <tspan x="84" dy="30">and recruiter-ready preview.</tspan>
+  </text>
+  <rect x="84" y="212" width="180" height="44" rx="22" fill="#1F2937" stroke="#374151"/>
+  <text x="116" y="240" fill="white" font-size="18" font-family="Arial">Senior Flutter Dev</text>
+  <rect x="280" y="212" width="156" height="44" rx="22" fill="#1F2937" stroke="#374151"/>
+  <text x="320" y="240" fill="white" font-size="18" font-family="Arial">Modern Edge</text>
+  <rect x="452" y="212" width="188" height="44" rx="22" fill="#1F2937" stroke="#374151"/>
+  <text x="485" y="240" fill="white" font-size="17" font-family="Arial">Recruiter Review</text>
+  <rect x="40" y="334" width="720" height="824" rx="34" fill="white"/>
+  <rect x="78" y="372" width="644" height="748" rx="28" fill="#FBFCFE" stroke="#E5E7EB"/>
+  <text x="116" y="446" fill="#111827" font-size="40" font-family="Arial" font-weight="700">Snehal Chauhan</text>
+  <text x="116" y="488" fill="#2563EB" font-size="24" font-family="Arial" font-weight="700">Flutter Developer</text>
+  <rect x="552" y="414" width="132" height="44" rx="22" fill="#DBEAFE"/>
+  <text x="579" y="442" fill="#1D4ED8" font-size="20" font-family="Arial" font-weight="700">92% Match</text>
+  <line x1="116" y1="534" x2="684" y2="534" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="116" y="588" fill="#111827" font-size="22" font-family="Arial" font-weight="700">Professional Summary</text>
+  <text x="116" y="624" fill="#4B5563" font-size="20" font-family="Arial">
+    <tspan x="116" dy="0">Mobile developer focused on clean architecture,</tspan>
+    <tspan x="116" dy="26">sharp UI systems, and practical product execution.</tspan>
+  </text>
+  <text x="116" y="742" fill="#111827" font-size="22" font-family="Arial" font-weight="700">Core Skills</text>
+  <rect x="116" y="776" width="112" height="40" rx="20" fill="#EFF6FF"/>
+  <text x="147" y="802" fill="#1D4ED8" font-size="18" font-family="Arial">Flutter</text>
+  <rect x="240" y="776" width="90" height="40" rx="20" fill="#EFF6FF"/>
+  <text x="272" y="802" fill="#1D4ED8" font-size="18" font-family="Arial">Dart</text>
+  <rect x="342" y="776" width="110" height="40" rx="20" fill="#EFF6FF"/>
+  <text x="374" y="802" fill="#1D4ED8" font-size="18" font-family="Arial">Firebase</text>
+  <rect x="464" y="776" width="118" height="40" rx="20" fill="#EFF6FF"/>
+  <text x="493" y="802" fill="#1D4ED8" font-size="18" font-family="Arial">REST APIs</text>
+  <text x="116" y="896" fill="#111827" font-size="22" font-family="Arial" font-weight="700">Workspace Actions</text>
+  <rect x="116" y="930" width="178" height="52" rx="18" fill="#1D4ED8"/>
+  <text x="157" y="963" fill="white" font-size="20" font-family="Arial" font-weight="700">Open Editor</text>
+  <rect x="312" y="930" width="158" height="52" rx="18" fill="#EEF2FF"/>
+  <text x="357" y="963" fill="#3730A3" font-size="20" font-family="Arial" font-weight="700">View Score</text>
+  <rect x="488" y="930" width="166" height="52" rx="18" fill="#F3F4F6"/>
+  <text x="525" y="963" fill="#111827" font-size="20" font-family="Arial" font-weight="700">Preview PDF</text>
+  <text x="40" y="1242" fill="#111827" font-size="34" font-family="Arial" font-weight="700">AI Guidance</text>
+  <rect x="40" y="1284" width="720" height="118" rx="28" fill="white"/>
+  <text x="74" y="1334" fill="#111827" font-size="24" font-family="Arial" font-weight="700">Rewrite Suggestions</text>
+  <text x="74" y="1366" fill="#4B5563" font-size="19" font-family="Arial">
+    <tspan x="74" dy="0">Turn generic bullet points into measurable,</tspan>
+    <tspan x="74" dy="24">role-specific achievements.</tspan>
+  </text>
+</svg>

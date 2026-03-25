@@ -1,0 +1,49 @@
+<svg width="800" height="1600" viewBox="0 0 800 1600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1600" fill="#EEF2FF"/>
+  <rect x="56" y="40" width="688" height="80" rx="24" fill="#111827"/>
+  <text x="88" y="89" fill="white" font-size="24" font-family="Arial" font-weight="700">Resume Preview</text>
+  <rect x="70" y="154" width="660" height="1320" rx="28" fill="white"/>
+  <rect x="110" y="196" width="580" height="122" rx="26" fill="#F8FAFC"/>
+  <text x="138" y="252" fill="#111827" font-size="40" font-family="Arial" font-weight="700">Snehal Chauhan</text>
+  <text x="138" y="290" fill="#2563EB" font-size="22" font-family="Arial" font-weight="700">Flutter Developer</text>
+  <rect x="512" y="226" width="140" height="42" rx="21" fill="#DBEAFE"/>
+  <text x="546" y="253" fill="#1D4ED8" font-size="18" font-family="Arial" font-weight="700">Top Match</text>
+  <text x="110" y="388" fill="#111827" font-size="24" font-family="Arial" font-weight="700">Summary</text>
+  <text x="110" y="428" fill="#4B5563" font-size="20" font-family="Arial">
+    <tspan x="110" dy="0">Mobile developer focused on clean architecture,</tspan>
+    <tspan x="110" dy="26">product execution, and reusable UI systems.</tspan>
+  </text>
+  <line x1="110" y1="516" x2="690" y2="516" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="110" y="586" fill="#111827" font-size="24" font-family="Arial" font-weight="700">Experience Highlights</text>
+  <rect x="110" y="618" width="580" height="120" rx="24" fill="#F9FAFB"/>
+  <text x="136" y="664" fill="#111827" font-size="20" font-family="Arial" font-weight="700">Reusable UI Systems</text>
+  <text x="136" y="694" fill="#4B5563" font-size="18" font-family="Arial">
+    <tspan x="136" dy="0">Built scalable UI patterns that reduced duplication</tspan>
+    <tspan x="136" dy="24">and accelerated screen delivery.</tspan>
+  </text>
+  <rect x="110" y="760" width="580" height="120" rx="24" fill="#F9FAFB"/>
+  <text x="136" y="806" fill="#111827" font-size="20" font-family="Arial" font-weight="700">Portfolio Product Design</text>
+  <text x="136" y="836" fill="#4B5563" font-size="18" font-family="Arial">
+    <tspan x="136" dy="0">Created recruiter-facing app concepts with stronger</tspan>
+    <tspan x="136" dy="24">visual hierarchy and clearer feature flow.</tspan>
+  </text>
+  <text x="110" y="962" fill="#111827" font-size="24" font-family="Arial" font-weight="700">Core Skills</text>
+  <rect x="110" y="996" width="110" height="42" rx="21" fill="#EFF6FF"/>
+  <text x="141" y="1023" fill="#1D4ED8" font-size="18" font-family="Arial">Flutter</text>
+  <rect x="232" y="996" width="90" height="42" rx="21" fill="#EFF6FF"/>
+  <text x="264" y="1023" fill="#1D4ED8" font-size="18" font-family="Arial">Dart</text>
+  <rect x="334" y="996" width="120" height="42" rx="21" fill="#EFF6FF"/>
+  <text x="365" y="1023" fill="#1D4ED8" font-size="18" font-family="Arial">Firebase</text>
+  <rect x="466" y="996" width="116" height="42" rx="21" fill="#EFF6FF"/>
+  <text x="493" y="1023" fill="#1D4ED8" font-size="18" font-family="Arial">REST APIs</text>
+  <rect x="110" y="1108" width="580" height="220" rx="26" fill="#111827"/>
+  <text x="142" y="1170" fill="#93C5FD" font-size="18" font-family="Arial">Preview Notes</text>
+  <text x="142" y="1216" fill="white" font-size="28" font-family="Arial" font-weight="700">
+    <tspan x="142" dy="0">ATS-friendly layout with strong</tspan>
+    <tspan x="142" dy="32">visual hierarchy</tspan>
+  </text>
+  <text x="142" y="1292" fill="#D1D5DB" font-size="19" font-family="Arial">
+    <tspan x="142" dy="0">Designed to look polished for recruiters</tspan>
+    <tspan x="142" dy="24">while staying clean and readable.</tspan>
+  </text>
+</svg>
